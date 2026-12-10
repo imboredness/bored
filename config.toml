@@ -64,7 +64,6 @@ numlock_toggle = false
 sensitivity = 0.0
 accel_profile = "flat"
 scroll_button = "MouseMiddle"
-scroll_button_lock = false
 
 [input.touchpad]
 natural_scroll = false
