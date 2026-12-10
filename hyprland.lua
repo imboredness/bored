@@ -126,6 +126,9 @@ hl.config({
 
 		sensitivity = 0,
 		accel_profile = "flat",
+		scroll_method = "on_button_down",
+		scroll_button = 274,
+			
 		touchpad = {
 			natural_scroll = false,
 		},
